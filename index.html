@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Me and Projects - Responsive, accessible HTML/CSS page">
+  <title>About Me & Projects</title>
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="header" role="banner">
+    <div class="header__container">
+      <h1 class="site-title">Bryan Reotita</h1>
+      <nav class="header__nav" aria-label="Main Navigation">
+        <ul class="header__nav-list">
+          <li><a href="#about" class="header__nav-link">About</a></li>
+          <li><a href="#projects" class="header__nav-link">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="main" role="main">
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="about__title">About Me</h2>
+      <figure class="about__figure">
+        <img src="https://i.pinimg.com/736x/66/5d/59/665d597c0efb936b3b69b55907fdf58b.jpg" alt="Photo of Your Name, web developer at Universidad de Dagupan" class="about__img" />
+      </figure>
+      <p class="about__desc">Hello! I’m <strong>Bryan Reotita</strong>, an aspiring web developer with a focus on writing clean, efficient code. I prioritize accessibility and performance in every project. This page showcases modern, inclusive web design using only HTML and CSS best practices.</p>
+    </section>
+    <section id="projects" class="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="projects__title">Projects</h2>
+      <ul class="projects__list">
+        <li class="projects__item">
+          <h3 class="projects__item-title">Project I</h3>
+          <p class="projects__item-desc">Short description of what it does and what you learned.</p>
+          <a href="#" class="projects__item-link" aria-label="View Project One">View</a>
+        </li>
+        <li class="projects__item">
+          <h3 class="projects__item-title">Project II</h3>
+          <p class="projects__item-desc">Short description of what it does and what you learned.</p>
+          <a href="#" class="projects__item-link" aria-label="View Project Two">View</a>
+        </li>
+        <li class="projects__item">
+          <h3 class="projects__item-title">Project III</h3>
+          <p class="projects__item-desc">Short description of what it does and what you learned.</p>
+          <a href="#" class="projects__item-link" aria-label="View Project Three">View</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer" role="contentinfo">
+    <p>&nbsp;&nbsp; &copy; 2025 Bryan Reotita</p>
+  </footer>
+</body>
+</html>
